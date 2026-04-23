@@ -1,0 +1,11 @@
+node_modules/
+data/
+*.log
+.env
+.env.local
+.DS_Store
+coverage/
+.nyc_output/
+dist/
+.vscode/
+.idea/
